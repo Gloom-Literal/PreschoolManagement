@@ -8,7 +8,7 @@
 
 ## Демонстрация работы
 
-![Демонстрация работы приложения](demo/demo.webm)
+<video src="https://raw.githubusercontent.com/Gloom-Literal/PreschoolManagement/main/demo/demo.webm" controls muted width="480"></video>
 
 *(Полная версия ролика в исходном качестве — 1080×2400 — хранится локально в
 `demo/Preschool Managment App.webm`, в репозиторий не включена из-за лимита

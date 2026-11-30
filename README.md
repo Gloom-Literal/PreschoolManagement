@@ -11,11 +11,6 @@
 <video src="https://raw.githubusercontent.com/Gloom-Literal/PreschoolManagement/main/demo/demo.webm" controls muted width="480"></video>
 
 🔗 **Скачать видео:** [`demo/demo.webm` (10 МБ)](https://github.com/Gloom-Literal/PreschoolManagement/raw/main/demo/demo.webm)
----
-
-*(Полная версия ролика в исходном качестве — 1080×2400 — хранится локально в
-`demo/Preschool Managment App.webm`, в репозиторий не включена из-за лимита
-размера файлов GitHub.)*
 
 В демо показаны: главное меню разделов, списки учеников и родителей с поиском
 по ФИО, добавление и редактирование записей, создание договора с автоматической
